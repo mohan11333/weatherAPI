@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- // To get google poppins professional font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="search-section">
+            <h1>Weather Dashboard</h1>
+            <div class="search-box">
+                <input type="text" id="cityInput" list="citySuggestions" placeholder="Enter city (e.g., Surat)..." autocomplete="off">
+                <button id="searchBtn">Search</button>
+                <datalist id="citySuggestions"></datalist>
+            </div>
+        </div>
+
+        <div id="weatherDisplay" class="current-weather">
+            <p>Enter a city to see the current weather and 7-day forecast.</p>
+        </div>
+
+        <h2 class="forecast-title" style="display: none;" id="forecastHeading">7-Day Forecast</h2>
+        <div id="forecastContainer" class="forecast-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
