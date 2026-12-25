@@ -1,5 +1,5 @@
 // Replace 'YOUR_API_KEY' with your actual key from WeatherAPI.com
-const apiKey = '6ff47571081e4dafb0555217262xyz'; 
+const apiKey = 'YOUR_API_KEY'; 
 
 const searchBtn = document.getElementById('searchBtn');
 const cityInput = document.getElementById('cityInput');
